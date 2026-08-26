@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Joaquin Shop Smile</title>
+  <meta name="description" content="Joaquin Shop Smile - Personal site" />
+  <style>
+    :root{--bg:#0f0f10;--card:#1877f2;--card-hover:#145dbf;--muted:#a0a0a0;--text:#ffffff;--radius:12px}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter, Arial, Helvetica, sans-serif;background:var(--bg);color:var(--text);display:flex;align-items:center;justify-content:center;padding:24px;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+    .container{width:100%;max-width:420px;text-align:center;padding:28px;border-radius:16px}
+    .profile-img{width:110px;height:110px;border-radius:50%;object-fit:cover;border:3px solid var(--card);display:inline-block;margin-bottom:14px}
+    h1{font-size:1.4rem;margin:6px 0}
+    p{color:var(--muted);font-size:0.95rem;margin:0 0 20px}
+    .links{display:flex;flex-direction:column;gap:12px;align-items:stretch}
+    .link-card{display:flex;align-items:center;gap:12px;justify-content:center;text-decoration:none;color:var(--text);background:var(--card);padding:12px 14px;border-radius:var(--radius);font-weight:600;transition:transform .16s ease, background-color .12s;box-shadow: 0 6px 18px rgba(0,0,0,.35)}
+    .link-card:hover,.link-card:focus{transform:translateY(-3px);background:var(--card-hover);outline:none}
+    .link-card:focus-visible{box-shadow:0 0 0 4px rgba(24,119,242,0.18)}
+    .icon{width:20px;height:20px;display:inline-block;flex:0 0 20px}
+    @media (max-width:420px){.container{padding:20px}.link-card{padding:11px}}
+  </style>
+</head>
+<body>
+  <main class="container" aria-labelledby="pageTitle">
+    <img src="profile.svg" alt="Profile picture ng Joaquin Shop Smile" class="profile-img" loading="lazy" />
+    <h1 id="pageTitle">Joaquin Shop Smile</h1>
+    <p>I-click ang button sa ibaba para pumunta sa aking Facebook profile.</p>
+
+    <nav class="links" aria-label="Social links">
+      <a
+        class="link-card"
+        href="https://www.facebook.com/share/1JeXWkY9Mh/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Buksan ang Facebook link (magbubukas sa bagong tab)">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 12a10 10 0 1 0-11.5 9.9v-7H8.9v-2.9h1.6V9.1c0-1.6 1-2.5 2.4-2.5.7 0 1.4.1 1.4.1v1.6h-.8c-.8 0-1 0-1 1v1.2h1.7l-.3 2.9h-1.4v7A10 10 0 0 0 22 12z"/>
+          </svg>
+        </span>
+        <span>Visit My Facebook Profile</span>
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
